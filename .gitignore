@@ -1,0 +1,21 @@
+﻿# Segredos
+.env
+.env.*
+!.env.exemplo
+*.key
+*.pem
+credentials*.json
+*token*
+
+# Exports do n8n com dados reais
+workflow/*-producao.json
+workflow/*-real.json
+*_backup.json
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+node_modules/
